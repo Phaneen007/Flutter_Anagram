@@ -7,7 +7,7 @@ import 'package:http/http.dart' as http;
 /// using Google Gemini via OpenRouter.
 class LLMService {
   // IMPORTANT: Replace with your actual OpenRouter API key
-  static const String _apiKey = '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';
+  static const String _apiKey = '';
   static const String _apiUrl = 'https://openrouter.ai/api/v1/chat/completions';
   static const String _model = 'google/gemini-2.5-flash';
 
